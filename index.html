@@ -10,18 +10,18 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=JetBrains+Mono:wght@500&display=swap">
 <style>
-:root { --black: #111111; --bone: #F4F1EC; --concrete: #8A8A8A; --orange: #FF6B00; color-scheme: dark }
+:root { --black: #111111; --bone: #F4F1EC; --concrete: #8A8A8A; --orange: #FF6B00; --yellow: #FFB800; color-scheme: dark }
 * { box-sizing: border-box }
 html, body { height: 100% }
 body { margin: 0; background: var(--black); color: var(--bone); font-family: 'Archivo', system-ui, Arial, sans-serif; overflow: hidden; -webkit-font-smoothing: antialiased }
 .page { position: relative; min-height: 100%; display: flex; flex-direction: column; justify-content: space-between; padding: max(28px, env(safe-area-inset-top)) max(24px, env(safe-area-inset-right)) max(28px, env(safe-area-inset-bottom)) max(24px, env(safe-area-inset-left)) }
-.band { position: absolute; top: -10%; right: 24%; width: clamp(110px, 16vw, 260px); height: 130%; background: var(--orange); transform: skewX(45deg); transform-origin: top; animation: slide 1s cubic-bezier(.7,0,.2,1) both }
+.band { position: absolute; top: -10%; right: 24%; width: clamp(110px, 16vw, 260px); height: 130%; background: var(--yellow); transform: skewX(45deg); transform-origin: top; animation: slide 1s cubic-bezier(.7,0,.2,1) both }
 @keyframes slide { from { transform: skewX(45deg) translateY(-110%) } }
 .top, .bottom { position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: #B9B6B0 }
 .center { position: relative; max-width: 1200px }
 .logo { display: block; width: min(560px, 82vw); height: auto; margin: 0 0 clamp(28px, 5vw, 56px) -2%; animation: rise .9s .2s cubic-bezier(.7,0,.2,1) both }
 h1 { margin: 0; font-weight: 900; font-variation-settings: 'wdth' 112; text-transform: uppercase; font-size: clamp(56px, 12vw, 190px); line-height: .86; letter-spacing: -.01em; animation: rise .9s .35s cubic-bezier(.7,0,.2,1) both }
-h1 em { font-style: italic; font-weight: 300; font-variation-settings: 'wdth' 90; text-transform: none; color: var(--orange) }
+h1 em { font-style: italic; font-weight: 300; font-variation-settings: "wdth" 90; text-transform: none; color: var(--yellow) }
 p.lead { max-width: 34ch; margin: 28px 0 0; font-size: clamp(17px, 1.6vw, 21px); line-height: 1.5; color: #D9D6D0; animation: rise .9s .5s cubic-bezier(.7,0,.2,1) both }
 @keyframes rise { from { opacity: 0; transform: translateY(24px) } }
 @media (max-width: 700px) { .band { right: -18% } }
