@@ -1,4 +1,4 @@
-import{r as vr,j as fc}from"./index-D9gX4D43.js";/**
+import{r as vr,j as fc}from"./index-DNDfE9np.js";/**
  * @license
  * Copyright 2010-2024 Three.js Authors
  * SPDX-License-Identifier: MIT
